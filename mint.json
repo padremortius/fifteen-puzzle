@@ -1,0 +1,32 @@
+{
+  "name": "fifteen-puzzle",
+  "mint-version": "0.28.1 <= v < 1.0.0",
+  "source-directories": [
+    "source"
+  ],
+  "test-directories": [
+    "tests"
+  ],
+  "application": {
+    "title": "15 puzzle",
+    "display": "standalone",
+    "orientation": "portrait",
+    "head": "assets/head.html",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+      "charset": "utf-8",
+      "keywords": [
+        "mint",
+        "mint-lang",
+        "пятнашки",
+        "fifteen-puzzle"
+      ]
+    }
+  },
+  "dependencies": {
+    "mint-tabler-icons": {
+      "repository": "https://github.com/mint-lang/mint-tabler-icons",
+      "constraint": "3.20.0 <= v < 4.0.0"
+    }
+  }
+}
